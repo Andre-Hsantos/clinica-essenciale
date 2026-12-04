@@ -529,6 +529,7 @@ dialog.pick::backdrop{background:rgba(8,30,20,.6);backdrop-filter:blur(3px)}
 .pick__o b{font:500 22px/1.2 var(--serif);color:var(--forest)}
 .pick__o span,.pick__o small{grid-column:1;font-size:15px;color:var(--ink-2)}
 .pick__o small{font-weight:600;color:var(--moss-d)}
+.pick.ig .pick__o small{display:none}
 .pick__o svg{grid-column:2;grid-row:1/span 3;width:22px;height:22px;color:var(--forest)}
 .units{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,32px)}
 .unit{display:flex;flex-direction:column;border-radius:var(--r-lg);overflow:hidden;background:var(--white);box-shadow:inset 0 0 0 1px var(--line),0 30px 60px -44px rgba(18,48,31,.5)}
@@ -746,6 +747,7 @@ footer a:hover{color:var(--cream);text-decoration:underline;text-underline-offse
     </nav>
     <div class="hdr__r">
     <a class="btn btn--primary btn--sm" data-wa="Olá! Gostaria de agendar um horário na Clínica Viver." href="#contato">Agendar <span class="sr">pelo WhatsApp</span></a>
+    <a class="ig-btn ig-btn--sm" data-ig href="#contato" aria-label="Instagram da clínica"><svg aria-hidden="true"><use href="#i-insta"/></svg></a>
     </div>
     <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="sheet"><svg><use href="#i-menu"/></svg></button>
   </div>
@@ -772,6 +774,7 @@ footer a:hover{color:var(--cream);text-decoration:underline;text-underline-offse
         <div class="ctas rv d3">
           <a class="btn btn--primary" data-wa="Olá! Gostaria de agendar um horário na Clínica Viver." href="#contato"><svg><use href="#i-wa"/></svg>Agendar pelo WhatsApp</a>
           <a class="btn btn--ghost" href="#servicos">Ver serviços<svg class="arr"><use href="#i-arrow"/></svg></a>
+          <a class="ig-btn" data-ig href="#contato" aria-label="Instagram da clínica"><svg aria-hidden="true"><use href="#i-insta"/></svg></a>
         </div>
         <ul class="trust rv d3 d-only">
           <li><b>4,96</b><span><span class="stars" aria-hidden="true">★★★★★</span><br>105 avaliações no Wellhub</span></li>
@@ -1023,7 +1026,7 @@ footer a:hover{color:var(--cream);text-decoration:underline;text-underline-offse
 <footer>
   <div class="wrap">
     <div class="f-top">
-      <div class="f-brand"><img src="img/viver-simbolo-claro.svg" alt="Clínica Viver" width="84" height="84"><p>Invista no que é importante, invista em você.</p></div>
+      <div class="f-brand"><img src="img/viver-simbolo-claro.svg" alt="Clínica Viver" width="84" height="84"><p>Invista no que é importante, invista em você.</p><a class="btn btn--light f-ig" data-ig href="#contato"><svg aria-hidden="true"><use href="#i-insta"/></svg>Seguir no Instagram</a></div>
       <div class="d-only"><h3>Navegação</h3><ul><li><a href="#sobre">Sobre</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#pilates">Pilates</a></li><li><a href="#espaco">Espaço</a></li><li><a href="#perguntas">Perguntas</a></li></ul></div>
       <div><h3>Vila Velha</h3><ul><li>R. Pres. Getúlio Vargas, 105</li><li>Ataíde · 29119-135</li><li>Seg a sex, 6h–11h e 15h–20h</li><li><a href="https://wa.me/5527997496611" target="_blank" rel="noopener">(27) 99749-6611</a></li><li><a href="tel:+552731406611">(27) 3140-6611</a></li><li><a href="https://www.instagram.com/clinicaviver.vilavelha/" target="_blank" rel="noopener">@clinicaviver.vilavelha</a></li></ul></div>
       <div><h3>Cariacica</h3><ul><li>R. Argeu Pinheiro, 7</li><li>Itacibá · 29150-315</li><li>Seg a sex, 7h–12h e 15h–20h</li><li><a href="https://wa.me/5527992823953" target="_blank" rel="noopener">(27) 99282-3953</a></li><li><a href="https://www.instagram.com/clinicaviver.cariacica/" target="_blank" rel="noopener">@clinicaviver.cariacica</a></li></ul></div>
@@ -1037,11 +1040,11 @@ footer a:hover{color:var(--cream);text-decoration:underline;text-underline-offse
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <dialog class="pick" id="pick" aria-labelledby="pickT">
   <button class="close" id="pickClose" type="button" aria-label="Fechar"><svg aria-hidden="true"><use href="#i-x"/></svg></button>
-  <span class="tag">Agendar pelo WhatsApp</span>
+  <span class="tag" id="pickTag">Agendar pelo WhatsApp</span>
   <h3 id="pickT">Qual unidade é <em>melhor para você?</em></h3>
   <div class="pick__opts">
-    <a class="pick__o" data-u="vv" href="https://wa.me/5527997496611" target="_blank" rel="noopener"><b>Vila Velha</b><span>Ataíde · R. Pres. Getúlio Vargas, 105</span><small data-st="vv"><span class="t">Seg a sex, 6h–11h e 15h–20h</span></small><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
-    <a class="pick__o" data-u="cc" href="https://wa.me/5527992823953" target="_blank" rel="noopener"><b>Cariacica</b><span>Itacibá · R. Argeu Pinheiro, 7</span><small data-st="cc"><span class="t">Seg a sex, 7h–12h e 15h–20h</span></small><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    <a class="pick__o" data-u="vv" href="https://wa.me/5527997496611" target="_blank" rel="noopener"><b>Vila Velha</b><span class="pick__sub" data-addr="Ataíde · R. Pres. Getúlio Vargas, 105" data-handle="@clinicaviver.vilavelha">Ataíde · R. Pres. Getúlio Vargas, 105</span><small data-st="vv"><span class="t">Seg a sex, 6h–11h e 15h–20h</span></small><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    <a class="pick__o" data-u="cc" href="https://wa.me/5527992823953" target="_blank" rel="noopener"><b>Cariacica</b><span class="pick__sub" data-addr="Itacibá · R. Argeu Pinheiro, 7" data-handle="@clinicaviver.cariacica">Itacibá · R. Argeu Pinheiro, 7</span><small data-st="cc"><span class="t">Seg a sex, 7h–12h e 15h–20h</span></small><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
   </div>
 </dialog>
 
@@ -1057,11 +1060,17 @@ $('#yr').textContent=new Date().getFullYear();
 /* WhatsApp com mensagem pronta. Botões gerais perguntam a unidade antes; os do cartão de cada unidade vão direto.
    Sem JavaScript, os gerais levam para a seção das unidades. */
 const pick=$('#pick');let pickFrom;
+const IGU={vv:'clinicaviver.vilavelha',cc:'clinicaviver.cariacica'};
+const openPick=(from,mode,msg)=>{pickFrom=from;const ig=mode==='ig';pick.classList.toggle('ig',ig);
+  $('#pickTag').textContent=ig?'Instagram':'Agendar pelo WhatsApp';
+  $('#pickT').innerHTML=ig?'Qual unidade você <em>quer seguir?</em>':'Qual unidade é <em>melhor para você?</em>';
+  $$('.pick__o').forEach(o=>{const u=o.dataset.u,sub=o.querySelector('.pick__sub');
+    o.href=ig?`https://www.instagram.com/${IGU[u]}/`:waURL(u,msg);sub.textContent=ig?sub.dataset.handle:sub.dataset.addr});
+  pick.showModal()};
 $$('[data-wa]').forEach(a=>{
   if(a.dataset.u){a.href=waURL(a.dataset.u,a.dataset.wa);return}
-  a.addEventListener('click',e=>{e.preventDefault();pickFrom=a;
-    $$('.pick__o').forEach(o=>o.href=waURL(o.dataset.u,a.dataset.wa));
-    pick.showModal()})});
+  a.addEventListener('click',e=>{e.preventDefault();openPick(a,'wa',a.dataset.wa)})});
+$$('[data-ig]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();openPick(a,'ig')}));
 $$('.pick__o').forEach(o=>o.addEventListener('click',()=>setTimeout(()=>pick.close(),300)));
 $('#pickClose').onclick=()=>pick.close();
 pick.addEventListener('click',e=>{if(e.target===pick)pick.close()});

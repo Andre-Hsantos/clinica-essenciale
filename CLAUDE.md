@@ -29,7 +29,7 @@ O site é da Clínica Viver inteira, com duas unidades. Não generalizar por reg
 - Contraste mínimo 4,5:1 em texto pequeno (conferido).
 
 ## Fotos
-- `img/viver-*.webp`: 5 fotos de Vila Velha (Wellhub). `img/viver-cariacica-*.webp`: fotos de Cariacica (Wellhub). Pedir fotos da equipe e de aulas.
+- `img/viver-*.webp`: 5 fotos de Vila Velha (Wellhub). `img/viver-cariacica-*.webp`: fotos de Cariacica (Wellhub). `img/pexels-*.webp`: 3 fotos de banco (Pexels, licença livre) em Serviços (fisioterapeuta), Pilates (reformer) e Pilates na gestação. São genéricas, não são da clínica: trocar por fotos reais de aulas e atendimentos quando a clínica mandar. Pedir também fotos da equipe.
 - Página com `noindex` enquanto for proposta. Tirar ao publicar de verdade.
 
 ## Publicação

@@ -393,7 +393,7 @@ section{padding:clamp(88px,11vw,150px) 0;position:relative}
 .pil__media{position:relative}
 .pil__media .main{border-radius:var(--r-lg);overflow:hidden;aspect-ratio:4/5}
 .pil__media .main img{width:100%;height:100%;object-fit:cover}
-.pil__media .inset{position:absolute;right:-28px;bottom:-40px;width:44%;border-radius:var(--r);overflow:hidden;aspect-ratio:3/4;box-shadow:0 30px 60px -20px rgba(0,0,0,.5);border:6px solid var(--forest-d)}
+.pil__media .inset{position:absolute;right:-28px;top:-40px;width:44%;border-radius:var(--r);overflow:hidden;aspect-ratio:3/4;box-shadow:0 30px 60px -20px rgba(0,0,0,.5);border:6px solid var(--forest-d)}
 .pil__media .inset img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
 .pil__txt{display:grid;gap:26px;align-content:center}
 .pil__txt .lead{max-width:44ch}
@@ -404,12 +404,15 @@ section{padding:clamp(88px,11vw,150px) 0;position:relative}
 .gest__head h3{font-size:clamp(26px,2.4vw,32px);color:var(--cream);margin:0}
 .gest__head .link{color:var(--cream)}
 .gest__head .link svg{width:16px;height:16px}
+.gest__body{display:grid;gap:clamp(24px,3vw,36px);min-width:0}
+.gest__photo{margin:0;border-radius:var(--r-lg);overflow:hidden;aspect-ratio:21/9}
+.gest__photo img{width:100%;height:100%;object-fit:cover}
 .gest__list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px clamp(24px,3vw,40px)}
 .gest__list li{display:grid;gap:8px;align-content:start}
 .gest__list b{font:600 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--sprout)}
 .gest__list span{font-size:16px;line-height:1.55;color:#D5E2D8}
 @media (max-width:960px){.gest{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:620px){.gest__list{grid-template-columns:minmax(0,1fr);gap:20px}}
+@media (max-width:620px){.gest__photo{aspect-ratio:4/3}.gest__list{grid-template-columns:minmax(0,1fr);gap:20px}}
 
 /* equipe */
 .team{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2vw,24px)}
@@ -702,7 +705,7 @@ footer a:hover{color:var(--cream);text-decoration:underline;text-underline-offse
   .f-top a{overflow-wrap:anywhere}
   .fab span{display:none}
   .fab{width:58px;padding:0;justify-content:center}
-  .pil__media .inset{width:46%;bottom:-28px}
+  .pil__media .inset{width:46%;top:-28px}
 }
 @media (max-width:360px){
   h1{font-size:40px}
@@ -846,7 +849,7 @@ footer a:hover{color:var(--cream);text-decoration:underline;text-underline-offse
           <a class="btn btn--primary" data-wa="Olá! Gostaria de agendar atendimento domiciliar. Meu bairro é:" href="#contato"><svg aria-hidden="true"><use href="#i-wa"/></svg>Agendar em casa<span class="sr"> pelo WhatsApp</span></a>
         </div>
       </div>
-      <figure class="svcs__photo rv d1"><img src="img/viver-fachada-servicos.webp" alt="Fachada da clínica com a lista de serviços na porta e o logo da Clínica Viver no vidro" width="1600" height="900" style="object-position:13% 50%" loading="lazy"></figure>
+      <figure class="svcs__photo rv d1"><img src="img/pexels-fisio-maos.webp" alt="Fisioterapeuta fazendo manobra de alongamento no ombro de um paciente deitado" width="1600" height="1067" style="object-position:34% 50%" loading="lazy"></figure>
     </div>
   </section>
 
@@ -854,7 +857,7 @@ footer a:hover{color:var(--cream);text-decoration:underline;text-underline-offse
   <section class="dark" id="pilates" aria-labelledby="h-pil">
     <div class="wrap pil">
       <div class="pil__media rv">
-        <div class="main"><img src="img/viver-estudio.webp" alt="Reformers e cadeira de pilates no estúdio da Clínica Viver" width="1600" height="900" style="object-position:22% 50%" loading="lazy"></div>
+        <div class="main"><img src="img/pexels-pilates-reformer.webp" alt="Mulher fazendo pilates no reformer, com as pernas estendidas e faixas nos pés" width="1600" height="1067" style="object-position:50% 50%" loading="lazy"></div>
         <div class="inset"><img src="img/viver-cariacica-aparelhos.webp" alt="Reformer e torre de pilates na unidade Cariacica" width="1600" height="900" style="object-position:72% 50%" loading="lazy"></div>
       </div>
       <div class="pil__txt">
@@ -873,11 +876,14 @@ footer a:hover{color:var(--cream);text-decoration:underline;text-underline-offse
           <p>Movimento e bem-estar para você e seu bebê, com acompanhamento de fisioterapeuta.</p>
           <a class="btn btn--light" data-wa="Olá! Gostaria de agendar uma aula de pilates para gestante." href="#contato"><svg aria-hidden="true"><use href="#i-wa"/></svg>Agendar aula para gestante<span class="sr"> pelo WhatsApp</span></a>
         </div>
+        <div class="gest__body">
+        <figure class="gest__photo"><img src="img/pexels-gestante-pilates.webp" alt="Gestante fazendo alongamento lateral sobre um tapete" width="1600" height="1068" style="object-position:50% 66%" loading="lazy"></figure>
         <ul class="gest__list">
           <li><b>Postura</b><span>Fortalece o corpo para acompanhar as mudanças da gestação.</span></li>
           <li><b>Respiração</b><span>Ajuda no controle da respiração e no relaxamento.</span></li>
           <li><b>Assoalho pélvico</b><span>Trabalha a musculatura que participa do parto.</span></li>
         </ul>
+        </div>
       </div>
     </div>
   </section>

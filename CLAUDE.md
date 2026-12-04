@@ -3,11 +3,11 @@
 Site de uma página (HTML, CSS e JavaScript juntos em `index.html`, fotos em `img/`). Sem build, sem dependências.
 Feito a partir do template da Clínica Essenciale (proposta recusada). Para ver: abrir o `index.html` no navegador.
 
-## Cliente (fontes: Wellhub das duas unidades, fachada e bio do Instagram)
+## Cliente (fontes: Wellhub das duas unidades, fachada, bio do Instagram e bio.site/ClinicaViverfisio)
 O site é da Clínica Viver inteira, com duas unidades. Não generalizar por região nem tratar como só Vila Velha.
 
-- **Vila Velha (Ataíde):** R. Pres. Getúlio Vargas, 105 (número da bio do Instagram e da parede; o Wellhub diz 244), 29119-135. WhatsApp (27) 99749-6611, fixo (27) 3140-6611, @clinicaviver.vilavelha, e-mail espacoviverfisioterapia@hotmail.com, Facebook "Espaço Viver". Seg a sex 6h–11h e 15h–20h. Wellhub 4,95 (81). Crefito RE001361 (na porta).
-- **Cariacica (Itacibá):** R. Argeu Pinheiro, 7, 29150-315, ~350 m da Praça de Itacibá. WhatsApp (27) 99282-3953 (telefone do Wellhub; confirmar se é WhatsApp), @clinicaviver.cariacica. Seg a sex 7h–12h e 15h–20h. Wellhub 5,0 (24). Tem Neopilates.
+- **Vila Velha (Ataíde):** R. Pres. Getúlio Vargas, 105 (número da bio do Instagram e da parede; o Wellhub diz 244), 29119-135. WhatsApp (27) 99749-6611, fixo (27) 3140-6611, @clinicaviver.vilavelha, e-mail espacoviverfisioterapia@hotmail.com, Facebook "Espaço Viver". Seg a sex 6h–11h e 15h–20h. Wellhub 4,95 (81). Crefito RE001361 (na porta). Mapa e "Como chegar" usam as coordenadas do bio.site (-20.343079,-40.320644).
+- **Cariacica (Itacibá):** R. Argeu Pinheiro, 7, 29150-315, ~350 m da Praça de Itacibá. WhatsApp (27) 99282-3953 (confirmado no bio.site/ClinicaViverfisio), @clinicaviver.cariacica (o Wellhub ainda mostra o antigo @clinicaviverfisio). Seg a sex 7h–12h e 15h–20h. Wellhub 5,0 (24). Tem Neopilates.
 - Nota combinada no site: 4,96 em 105 avaliações (média ponderada das duas).
 - Serviços (porta de Vila Velha): fisioterapia geral, pilates, quiropraxia, agulhamento a seco, RPG, auriculoterapia, ventosaterapia, LPF, drenagem linfática, bandagem, liberação miofascial, ozonioterapia, atendimento domiciliar. Confirmar quais existem em Cariacica.
 - Benefícios: Wellhub (pilates, nas duas). Cartão de Todos: condições especiais em pilates, fisioterapia, RPG e terapias (post do Instagram).

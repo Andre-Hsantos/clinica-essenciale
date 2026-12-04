@@ -557,6 +557,16 @@ dialog.pick::backdrop{background:rgba(8,30,20,.6);backdrop-filter:blur(3px)}
 @media (max-width:960px){.units,.bens{grid-template-columns:minmax(0,1fr)}.bens .perks--wide{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:620px){.partners{grid-template-columns:repeat(2,minmax(0,1fr))}.unit__map{height:200px}}
 
+/* avaliações */
+.revs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,24px)}
+.rev{margin:0;display:flex;flex-direction:column;gap:16px;padding:clamp(22px,2.6vw,32px);border-radius:var(--r-lg);background:var(--white);box-shadow:inset 0 0 0 1px var(--line),0 24px 48px -36px rgba(13,52,37,.28)}
+.rev .stars{font-size:17px}
+.rev blockquote{margin:0;flex:1}
+.rev blockquote p{margin:0;font:400 clamp(17px,1.4vw,19px)/1.5 var(--serif);color:var(--forest)}
+.rev figcaption{font:600 14px/1.2 var(--sans);letter-spacing:.04em;color:var(--moss-d)}
+@media (max-width:960px){.revs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.revs{grid-template-columns:minmax(0,1fr)}}
+
 /* final + rodapé */
 .final{text-align:center;display:grid;justify-items:center;gap:26px}
 .final h2{max-width:14ch}
@@ -943,6 +953,27 @@ footer a:hover{color:var(--cream);text-decoration:underline;text-underline-offse
   </dialog>
 
   <!-- PERGUNTAS -->
+  <!-- AVALIAÇÕES -->
+  <section id="avaliacoes" aria-labelledby="h-av">
+    <div class="wrap">
+      <div class="head head--row">
+        <div>
+          <span class="eyebrow rv">Avaliações</span>
+          <h2 id="h-av" class="rv d1">Quem já passou por aqui <em>recomenda.</em></h2>
+        </div>
+        <p class="lead rv d2 d-only">Avaliações reais de pacientes no Google, todas com 5 estrelas.</p>
+      </div>
+      <div class="revs">
+        <figure class="rev rv d1"><span class="stars" aria-label="5 de 5 estrelas">★★★★★</span><blockquote><p>Atendimento excelente, as fisioterapeutas são acolhedoras, os exercícios são individualizados e acompanhados por elas.</p></blockquote><figcaption>Cláudia D.</figcaption></figure>
+        <figure class="rev rv d2"><span class="stars" aria-label="5 de 5 estrelas">★★★★★</span><blockquote><p>Atendimento nota 10. Recepcionista simpática e atendentes excelentes sob o ponto de vista profissional e cuidados com os pacientes. Recepção simples porém aconchegante com um delicioso café. Recomendo!</p></blockquote><figcaption>Adilson O. S.</figcaption></figure>
+        <figure class="rev rv d3"><span class="stars" aria-label="5 de 5 estrelas">★★★★★</span><blockquote><p>Super clínica de pilates, fui muuuuito bem atendido. Ambiente climatizado, limpo e muito gostoso, além de que a Dra Rubia é uma fisioterapeuta quiropraxista sem precedentes. Recomendo a todos!</p></blockquote><figcaption>Felipe O. S.</figcaption></figure>
+        <figure class="rev rv d1"><span class="stars" aria-label="5 de 5 estrelas">★★★★★</span><blockquote><p>Boa tarde eu adoro lá sou muito bem atendida e assistida pelas fisioterapeuta lugar maravilhoso</p></blockquote><figcaption>Luiza B. Q.</figcaption></figure>
+        <figure class="rev rv d2"><span class="stars" aria-label="5 de 5 estrelas">★★★★★</span><blockquote><p>Ótimos profissionais! Atendimento de Bruna ( fisioterapeuta ), sem igual.</p></blockquote><figcaption>Cleir D.</figcaption></figure>
+        <figure class="rev rv d3"><span class="stars" aria-label="5 de 5 estrelas">★★★★★</span><blockquote><p>Excelente local...pra Pilates, sem mencionar que trabalha com quiropraxia. Excelente profissional.</p></blockquote><figcaption>Julierles C.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
   <section class="sand" id="perguntas" aria-labelledby="h-faq">
     <div class="wrap faq">
       <div class="head">

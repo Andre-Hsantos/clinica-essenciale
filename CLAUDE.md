@@ -13,7 +13,7 @@ O site é da Clínica Viver inteira, com duas unidades. Não generalizar por reg
 - Benefícios: Wellhub (pilates, nas duas). Cartão de Todos: condições especiais em pilates, fisioterapia, RPG e terapias (post do Instagram).
 - Parceiros (arte do Instagram): SINDIUPES, ABMES, SIGMATES, AMBEP, SUPORT-ES, SINASES, SINDPPENAL, ASPRA-ES. Logos em `img/parceiros/`, recortados da arte do Instagram (baixa resolução, ~100 px); trocar pelos originais se a clínica mandar.
 - Slogans: "Invista no que é importante, invista em você." e "Cuidar de você é o que nos move!"
-- Sem dados: equipe, depoimentos.
+- Avaliações do Google (prints enviados pelo cliente): 6 depoimentos reais, texto original (só tirei emojis), nome abreviado. Não sabemos de qual unidade é cada um, por isso a seção não cita unidade. Sem dados: equipe.
 
 ## Como o site trata as duas unidades
 - Botões "Agendar" gerais abrem um diálogo para escolher a unidade; a mensagem sai como "Olá, unidade X! ...". Sem JS, levam para #contato.

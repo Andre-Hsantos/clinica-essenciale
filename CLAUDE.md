@@ -3,16 +3,22 @@
 Site de uma página (HTML, CSS e JavaScript juntos em `index.html`, fotos em `img/`). Sem build, sem dependências.
 Feito a partir do template da Clínica Essenciale (proposta recusada). Para ver: abrir o `index.html` no navegador.
 
-## Cliente (fontes: página do Wellhub e fotos da fachada publicadas lá)
-- Clínica Viver Fisioterapia e Pilates, Unidade Vila Velha. Facebook "Espaço Viver". Crefito RE001361 (na porta).
-- R. Pres. Getúlio Vargas, 244, Ataíde, Vila Velha–ES, 29119-135. Ao lado da Igreja Presbiteriana, perto do ponto de ônibus. (A fachada mostra o número 105 na parede; confirmar.)
-- WhatsApp (27) 99749-6611, fixo (27) 3140-6611, Instagram @clinicaviver.vilavelha, e-mail espacoviverfisioterapia@hotmail.com.
-- Horário: seg a sex, 6h–11h e 15h–20h (almoço 11h–15h); sáb e dom fechado.
-- Serviços (porta): fisioterapia geral, pilates, quiropraxia, agulhamento a seco, RPG, auriculoterapia, ventosaterapia, LPF (barriga negativa), drenagem linfática, bandagem, liberação miofascial, ozonioterapia, atendimento domiciliar.
-- Pilates no Wellhub: pilates, Fit Pilates, pré-natal, reformer. Nota 4,95 (81 avaliações no Wellhub; não colocar no JSON-LD).
-- Comodidades: ar-condicionado, bebedouro, Wi-Fi, acesso para cadeira de rodas, fisioterapeuta.
-- Slogan (vidro da fachada): "Invista no que é importante, invista em você."
+## Cliente (fontes: Wellhub das duas unidades, fachada e bio do Instagram)
+O site é da Clínica Viver inteira, com duas unidades. Não generalizar por região nem tratar como só Vila Velha.
+
+- **Vila Velha (Ataíde):** R. Pres. Getúlio Vargas, 105 (número da bio do Instagram e da parede; o Wellhub diz 244), 29119-135. WhatsApp (27) 99749-6611, fixo (27) 3140-6611, @clinicaviver.vilavelha, e-mail espacoviverfisioterapia@hotmail.com, Facebook "Espaço Viver". Seg a sex 6h–11h e 15h–20h. Wellhub 4,95 (81). Crefito RE001361 (na porta).
+- **Cariacica (Itacibá):** R. Argeu Pinheiro, 7, 29150-315, ~350 m da Praça de Itacibá. WhatsApp (27) 99282-3953 (telefone do Wellhub; confirmar se é WhatsApp), @clinicaviver.cariacica. Seg a sex 7h–12h e 15h–20h. Wellhub 5,0 (24). Tem Neopilates.
+- Nota combinada no site: 4,96 em 105 avaliações (média ponderada das duas).
+- Serviços (porta de Vila Velha): fisioterapia geral, pilates, quiropraxia, agulhamento a seco, RPG, auriculoterapia, ventosaterapia, LPF, drenagem linfática, bandagem, liberação miofascial, ozonioterapia, atendimento domiciliar. Confirmar quais existem em Cariacica.
+- Benefícios: Wellhub (pilates, nas duas). Cartão de Todos: condições especiais em pilates, fisioterapia, RPG e terapias (post do Instagram).
+- Parceiros (arte do Instagram): SINDIUPES, ABMES, SIGMATES, AMBEP, SUPORT-ES, SINASES, SINDPPENAL, ASPRA-ES. Só nomes no site; pedir os logos para usar.
+- Slogans: "Invista no que é importante, invista em você." e "Cuidar de você é o que nos move!"
 - Sem dados: equipe, depoimentos.
+
+## Como o site trata as duas unidades
+- Botões "Agendar" gerais abrem um diálogo para escolher a unidade; a mensagem sai como "Olá, unidade X! ...". Sem JS, levam para #contato.
+- Botões dentro do cartão de cada unidade (`data-u="vv"`/`"cc"`) vão direto para o WhatsApp dela.
+- Horários ficam no objeto `U` do script; o "aberto agora" lê `data-st`.
 
 ## Identidade visual (tirada do logo)
 - Logo: duas figuras-árvore. "Clínica" e a figura da esquerda em verde-folha; "Viver" e a figura da direita em verde-floresta. Letras em sans humanista.
@@ -23,7 +29,7 @@ Feito a partir do template da Clínica Essenciale (proposta recusada). Para ver:
 - Contraste mínimo 4,5:1 em texto pequeno (conferido).
 
 ## Fotos
-- `img/viver-*.webp`: as 5 fotos da clínica no Wellhub (1600x900). Pedir mais fotos do estúdio, da equipe e de aulas.
+- `img/viver-*.webp`: 5 fotos de Vila Velha (Wellhub). `img/viver-cariacica-*.webp`: fotos de Cariacica (Wellhub). Pedir fotos da equipe e de aulas.
 - Página com `noindex` enquanto for proposta. Tirar ao publicar de verdade.
 
 ## Publicação

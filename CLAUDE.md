@@ -11,7 +11,7 @@ O site é da Clínica Viver inteira, com duas unidades. Não generalizar por reg
 - Nota combinada no site: 4,96 em 105 avaliações (média ponderada das duas).
 - Serviços (porta de Vila Velha): fisioterapia geral, pilates, quiropraxia, agulhamento a seco, RPG, auriculoterapia, ventosaterapia, LPF, drenagem linfática, bandagem, liberação miofascial, ozonioterapia, atendimento domiciliar. Em Cariacica só estão confirmados pilates, fisioterapia, RPG, terapias e atendimento domiciliar (posts do @clinicaviver.cariacica); o site diz isso no cartão da unidade e numa pergunta frequente. Atualizar quando a clínica confirmar o resto.
 - Benefícios: Wellhub (pilates, nas duas). Cartão de Todos: condições especiais em pilates, fisioterapia, RPG e terapias (post do Instagram).
-- Parceiros (arte do Instagram): SINDIUPES, ABMES, SIGMATES, AMBEP, SUPORT-ES, SINASES, SINDPPENAL, ASPRA-ES. Só nomes no site; pedir os logos para usar.
+- Parceiros (arte do Instagram): SINDIUPES, ABMES, SIGMATES, AMBEP, SUPORT-ES, SINASES, SINDPPENAL, ASPRA-ES. Logos em `img/parceiros/`, recortados da arte do Instagram (baixa resolução, ~100 px); trocar pelos originais se a clínica mandar.
 - Slogans: "Invista no que é importante, invista em você." e "Cuidar de você é o que nos move!"
 - Sem dados: equipe, depoimentos.
 
